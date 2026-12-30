@@ -48,11 +48,6 @@ eduardo@github:~$ sobre
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=eduxds2&theme=tokyo-night&hide_border=true" />
 </p>
 
-## 🐍 Contribuições
-<p align="center">
-  <img width="100%" src="./profile/cobrinha.svg" />
-</p>
-
 ## 💼 Para recrutadores
 > [!IMPORTANT]
 > [📄 Ver meu currículo](./curriculo.pdf)
